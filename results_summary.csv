@@ -1,0 +1,15 @@
+Item,Value
+Dataset,Chest X-ray Pneumonia (Kaggle) – balanced subset
+Images used (train/val/test),209 / 44 / 47
+Input size,128x128x1
+Optimizer / LR,Adam / 0.001
+Loss,Binary cross-entropy
+Epochs / Batch,10 / 32
+Accuracy,0.8723
+Precision,0.8889
+Recall (Sensitivity),0.8000
+Specificity,0.9259
+F1-score,0.8421
+Training time (s),48.5
+Model size (MB),37.86
+Inference time (ms/image),91.40
